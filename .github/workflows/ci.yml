@@ -1,0 +1,26 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Hook unit tests
+        run: npm test
+      - name: Hooks parse
+        run: for f in harness/hooks/*.mjs harness/hooks/lib/*.mjs; do node --check "$f"; done
+      - name: Every skill has SKILL.md with name + description
+        run: |
+          for d in skills/*/; do
+            n=$(basename "$d"); f="$d/SKILL.md"
+            test -f "$f" || { echo "missing $f"; exit 1; }
+            grep -q "^name: $n$" "$f" || { echo "$f: name must be $n"; exit 1; }
+            grep -q "^description: " "$f" || { echo "$f: missing description"; exit 1; }
+          done
+      - name: Validate catalog entities
+        run: npx --yes @roadiehq/backstage-entity-validator@latest $(find . -name catalog-info.yaml -not -path './node_modules/*' | tr '\n' ' ')

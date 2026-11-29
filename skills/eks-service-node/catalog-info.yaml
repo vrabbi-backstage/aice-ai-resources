@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: eks-service-node
+  title: EKS services (Node.js containers)
+  description: Conventions for ShopFlow services that run as containers on Amazon EKS
+  tags: [eks, kubernetes]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend, infrastructure]
+  categories: [aws, kubernetes]
+  agents: [claude-code]
+  dependsOn:
+    - airesource:default/aws-tagging-policy

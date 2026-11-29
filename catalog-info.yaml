@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: shopflow-ai-resources
+  description: Skills, rules and hooks for AI coding agents at ShopFlow
+spec:
+  targets:
+    - ./harness/hooks/catalog-info.yaml
+    - ./skills/shopflow-platform-context/catalog-info.yaml
+    - ./skills/integrate-with-platform-api/catalog-info.yaml
+    - ./skills/aws-lambda-node/catalog-info.yaml
+    - ./skills/eks-service-node/catalog-info.yaml
+    - ./skills/api-change-management/catalog-info.yaml
+    - ./skills/new-service-golden-path/catalog-info.yaml
+    - ./skills/python-fastapi-service/catalog-info.yaml
+    - ./skills/dynamodb-access-patterns/catalog-info.yaml
+    - ./rules/shopflow-security-baseline/catalog-info.yaml
+    - ./rules/aws-tagging-policy/catalog-info.yaml
+    - ./rules/api-contract-first/catalog-info.yaml

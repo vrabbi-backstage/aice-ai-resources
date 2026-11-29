@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: python-fastapi-service
+  title: Python FastAPI services
+  description: Conventions for ShopFlow Python services (FastAPI, uv, pytest)
+  tags: [python]
+spec:
+  type: skill
+  lifecycle: production
+  owner: team-data
+  system: ai-tooling
+  disciplines: [backend, data]
+  categories: [framework]
+  agents: [claude-code]

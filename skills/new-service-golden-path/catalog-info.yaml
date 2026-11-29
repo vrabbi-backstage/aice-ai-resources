@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: new-service-golden-path
+  title: Creating a new service (golden path)
+  description: Create new ShopFlow services only from Backstage software templates via MCP
+  tags: [baseline]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend]
+  categories: [platform]
+  agents: [claude-code]

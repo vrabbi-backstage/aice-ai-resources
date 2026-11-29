@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: integrate-with-platform-api
+  title: Integrate with a platform API (TypeScript)
+  description: Write a typed client for another ShopFlow service from its catalog contract
+  tags: [typescript, node]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend]
+  categories: [integration]
+  agents: [claude-code]
+  dependsOn:
+    - airesource:default/shopflow-platform-context

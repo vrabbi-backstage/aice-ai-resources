@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: aws-lambda-node
+  title: AWS Lambda services (Node.js + Terraform)
+  description: Conventions for ShopFlow services that run on AWS Lambda behind API Gateway
+  tags: [aws-lambda]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend, infrastructure]
+  categories: [aws, serverless]
+  agents: [claude-code]
+  dependsOn:
+    - airesource:default/aws-tagging-policy

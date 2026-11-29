@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: shopflow-harness-hooks
+  title: ShopFlow Claude Code harness hooks
+  description: >-
+    SessionStart context + AI-resource sync, reuse-before-build, API blast-radius guard,
+    catalog-info auto-sync and the local policy gate. Installed into .claude/hooks of every repo.
+  tags: [baseline, claude-code, hooks]
+  annotations:
+    aice.io/install-path: .claude/hooks
+spec:
+  type: hook
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling

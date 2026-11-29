@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: shopflow-security-baseline
+  title: Security baseline
+  description: Non-negotiable security rules for all ShopFlow code
+  tags: [baseline]
+spec:
+  type: rule
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend, frontend, infrastructure]
+  category: security
+  rationale: Mirrors the checks CI and the policy gate enforce, so the agent gets it right the first time.

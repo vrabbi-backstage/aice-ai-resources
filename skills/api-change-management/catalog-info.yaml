@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: api-change-management
+  title: Evolving an API safely
+  description: How to change an OpenAPI contract without breaking consumers
+  tags: [openapi]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend]
+  categories: [api-design]
+  agents: [claude-code]
+  dependsOn:
+    - airesource:default/api-contract-first

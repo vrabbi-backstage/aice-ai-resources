@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: shopflow-platform-context
+  title: Working with the ShopFlow platform
+  description: How to use the Backstage MCP server for context, reuse, contracts and blast radius
+  tags: [baseline]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend, frontend, infrastructure]
+  categories: [platform]
+  agents: [claude-code]

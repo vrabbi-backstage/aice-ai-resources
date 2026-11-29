@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: dynamodb-access-patterns
+  title: DynamoDB access patterns
+  description: Single-table design and SDK v3 usage for ShopFlow services that store data in DynamoDB
+  tags: [dynamodb]
+spec:
+  type: skill
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend]
+  categories: [aws, data]
+  agents: [claude-code]

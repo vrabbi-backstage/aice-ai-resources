@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: aws-tagging-policy
+  title: AWS tagging policy
+  description: Mandatory tags on every AWS resource - they wire infrastructure into the Backstage catalog
+  tags: [aws, terraform]
+spec:
+  type: rule
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [infrastructure]
+  category: infrastructure
+  rationale: Backstage ingests AWS resources and uses these tags for ownership and dependency edges; untagged resources are orphans nobody can reason about.

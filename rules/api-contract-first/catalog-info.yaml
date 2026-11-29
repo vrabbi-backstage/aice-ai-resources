@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: api-contract-first
+  title: Contract-first APIs
+  description: Every HTTP API is described by an OpenAPI file that is registered in the catalog
+  tags: [openapi]
+spec:
+  type: rule
+  lifecycle: production
+  owner: platform-team
+  system: ai-tooling
+  disciplines: [backend]
+  category: api-design
+  rationale: Consumers and agents integrate from the catalog contract; an undocumented endpoint does not exist for them.
